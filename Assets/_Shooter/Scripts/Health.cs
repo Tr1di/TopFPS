@@ -6,7 +6,7 @@ namespace _Shooter.Scripts
 {
     public struct DamageInfo
     {
-        public float Amount;
+        public float Amount { get; set; }
     }
     
     public class Health : MonoBehaviour
