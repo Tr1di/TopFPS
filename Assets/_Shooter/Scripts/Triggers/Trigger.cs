@@ -2,7 +2,7 @@ using System.Linq;
 using Unity.Cinemachine;
 using UnityEngine;
 
-namespace _Shooter.Scripts.Triigers
+namespace _Shooter.Scripts.Triggers
 {
     public enum TriggerType
     {
@@ -13,6 +13,7 @@ namespace _Shooter.Scripts.Triigers
     public abstract class Trigger : MonoBehaviour
     {
         [Header("Trigger")]
+        [Space]
         [SerializeField] private TriggerType type;
         [SerializeField] private bool once;
         [SerializeField, TagField] private string[] tags = { "Player" };

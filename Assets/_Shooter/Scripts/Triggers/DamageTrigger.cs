@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace _Shooter.Scripts.Triigers
+namespace _Shooter.Scripts.Triggers
 {
     public class DamageTrigger : Trigger
     {

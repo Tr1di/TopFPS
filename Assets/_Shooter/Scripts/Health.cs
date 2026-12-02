@@ -12,7 +12,7 @@ namespace _Shooter.Scripts
     public class Health : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float max = 100f;
-
+        [Space]
         [SerializeField] private UnityEvent onDamage;
         [SerializeField] private UnityEvent onDeath;
         
@@ -27,6 +27,7 @@ namespace _Shooter.Scripts
         }
 
         public float Ratio => Mathf.Clamp01(Current / Max);
+        
         public bool IsAlive => Current > 0f;
         
         public event Action<Health, DamageInfo> OnDamage;

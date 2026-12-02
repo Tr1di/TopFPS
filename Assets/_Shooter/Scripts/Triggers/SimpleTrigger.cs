@@ -1,7 +1,7 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
-namespace _Shooter.Scripts.Triigers
+namespace _Shooter.Scripts.Triggers
 {
     public class SimpleTrigger : Trigger
     {
