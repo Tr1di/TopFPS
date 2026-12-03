@@ -33,7 +33,7 @@ namespace _Shooter.Scripts
         public event Action<Health, DamageInfo> OnDamage;
         public event Action<Health, DamageInfo> OnDeath; 
         
-        private void Start()
+        private void Awake()
         {
             Current = Max;
         }

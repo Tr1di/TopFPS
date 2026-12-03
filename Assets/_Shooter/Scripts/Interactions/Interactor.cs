@@ -17,8 +17,10 @@ namespace _Shooter.Scripts.Interactions
             var ray = new Ray(start, direction);
             
             if (!Physics.SphereCast(ray, radius, out var hit, distance)) return null;
+
+            hit.collider.TryGetComponent(out Interactive interactive);
             
-            return hit.collider.GetComponent<Interactive>();
+            return interactive;
         }
 
         public void OnInteract(InputValue value)
